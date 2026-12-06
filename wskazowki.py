@@ -1,18 +1,18 @@
 #funkcja porownania
-def wskazowka(tekstKomputer, tekstGracz):
+def wskazowka(cyfryKomputer, cyfryGracz):
     wynik = ''
 
-    for i in range(len(tekstKomputer)):
-        if tekstGracz[i] == tekstKomputer[i]:   #dobra cyfra
+    for i in range(len(cyfryKomputer)):
+        if cyfryGracz[i] == cyfryKomputer[i]:   #dobra cyfra
             wynik += '#'
-        elif tekstGracz[i] in tekstKomputer:    #zle miejsce
+        elif cyfryGracz[i] in cyfryKomputer:    #zle miejsce
             wynik += '*'
         else:                                   #zla cyfra
             wynik += 'X'
     return wynik
 
 #testowe wartosci
-tekstKomputer = '1234'
-tekstGracz = '1402'
+komputer = '1234'
+gracz = '1402'
 
-print(wskazowka(tekstKomputer, tekstGracz))
+print(wskazowka(komputer, gracz))
