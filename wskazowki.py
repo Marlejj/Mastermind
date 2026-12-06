@@ -10,9 +10,3 @@ def wskazowka(cyfryKomputer, cyfryGracz):
         else:                                   #zla cyfra
             wynik += 'X'
     return wynik
-
-#testowe wartosci
-komputer = '1234'
-gracz = '1402'
-
-print(wskazowka(komputer, gracz))
